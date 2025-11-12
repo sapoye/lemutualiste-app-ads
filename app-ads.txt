@@ -1,0 +1,5 @@
+# Fichier app-ads.txt pour l’application LeMutualiste
+# Autorise uniquement Google AdMob à vendre les espaces publicitaires de cette application.
+# Plus d'informations : https://support.google.com/admob/answer/9363767
+
+google.com, pub-7334219118145191, DIRECT, f08c47fec0942fa0
